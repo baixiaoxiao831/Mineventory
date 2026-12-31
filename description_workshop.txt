@@ -25,5 +25,8 @@
 [/list]
 仅需客户端安装，支持简体中文和英文。可独立使用，联动入口随对应模组启用。
 
+[h2]源码与反馈[/h2]
+「我的背包」的[url=https://github.com/baixiaoxiao831/Mineventory]源代码[/url]和[url=https://github.com/baixiaoxiao831/Mineventory/blob/main/CHANGELOG.md]更新日志[/url]已在 GitHub 公开。遇到问题可前往 [url=https://github.com/baixiaoxiao831/Mineventory/issues]GitHub Issues[/url] 反馈，请附上模组版本、复现步骤和相关截图。
+
 非官方作品，与 Mojang、Microsoft 无关联，亦未获其认可。
 第三方图标来自 Applied Energistics 2、Inventory Profiles Next 和 Curios。署名、许可及可编辑源文件见模组内的 licenses/Artwork.txt 和 licenses/Artwork-source.zip。
