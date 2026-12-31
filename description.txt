@@ -1,0 +1,7 @@
+我的背包（Mineventory）为泰拉瑞亚加入 Minecraft 风格的物品栏和快捷栏。在同一界面切换装备、装饰和染料，查看属性来源，整理宝箱或更换本地皮肤。打开背包后按 P 切换回原版界面。仅需客户端安装，JEI 等联动模组均为可选。
+
+Mineventory brings a Minecraft-style inventory and hotbar to Terraria. Switch between equipment, vanity items and dyes, inspect stat bonuses, organize chests or load a local skin. Press P with your inventory open to switch to the vanilla interface. Client-side only. JEI and other integrations are optional.
+
+第三方图标及源材料见 licenses/Artwork.txt 和 licenses/Artwork-source.zip。
+See licenses/Artwork.txt and licenses/Artwork-source.zip for artwork credits, licenses and source files.
+非官方作品，与 Mojang 或 Microsoft 无关联。Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.

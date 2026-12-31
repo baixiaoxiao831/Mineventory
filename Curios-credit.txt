@@ -1,0 +1,5 @@
+Curios API 5.14.1+1.20.1. Copyright (C) 2018-2020 C4. LGPL-3.0-or-later.
+https://github.com/TheIllusiveC4/Curios
+Assets/Silver.png and Assets/Gold.png are 14x14 crops of assets/curios/textures/gui/inventory.png at (50,0) and (50,14) respectively (2026-11-26).
+Assets/EquipmentSwitch.png is a 40x17 crop of inventory_revamp.png at (123,0). The dye toggle uses a custom pail drawn on the switch frame at runtime.
+See licenses/LICENSE, licenses/GPL, licenses/GPL.LESSER and licenses/Curios-source/.

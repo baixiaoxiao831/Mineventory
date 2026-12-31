@@ -1,0 +1,204 @@
+Keybinds.SwitchInventory.DisplayName: Switch Inventory
+
+Configs: {
+	HotbarLayout: {
+		Bottom: {
+			Label: Custom (bottom center)
+			Tooltip: ""
+		}
+
+		UpperLeft: {
+			Label: Custom (upper left)
+			Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: Vanilla (upper left)
+			Tooltip: ""
+		}
+
+		Tooltip: ""
+	}
+
+	InventoryConfig: {
+		DisplayName: Mineventory display
+
+		VanillaResourceBars: {
+			Label: Use vanilla health and mana bars
+			Tooltip: Show health and mana in the upper right using your selected resource style.
+		}
+
+		Hotbar: {
+			Label: Hotbar style and position
+			Tooltip: The bottom hotbar moves the boss bar to the top center. Both upper-left layouts keep the boss bar in its original position.
+		}
+
+		AlwaysShowDifficultyButtons: {
+			Label: Always show difficulty buttons
+			Tooltip: Show Calamity and Fargo's Souls difficulty buttons whenever the inventory opens. When disabled, each button remains visible for two more openings after selection.
+		}
+
+		HideImproveTrash: {
+			Label: Hide ImproveGame trash history
+			Tooltip: Hide the six slots and settings button while keeping automatic trash enabled.
+		}
+	}
+}
+
+UI: {
+	BrowseRecipes: Browse available recipes
+	NoRecipes: No recipes available
+	RecipeRequirements: Check ingredients, crafting stations and recipe conditions
+	BossLog: Boss Log
+	BackToVanity: Back to vanity
+	BackToEquipment: Back to equipment
+	ShowDyes: Show dyes
+	Dye: " dye"
+	NoEquipmentSlotsAvailable: No equipment slots available
+	ShowEquipment: Show equipment
+	ShowVanity: Show vanity
+	Accessory: "Accessory "
+	VanitySlot: Vanity slot
+	EquipmentSlot: Equipment slot
+	Pet: Pet
+	LightPet: Light pet
+	Minecart: Minecart
+	Mount: Mount
+	Hook: Hook
+	DisableMinecartUpgrade: Disable minecart upgrade
+	EnableMinecartUpgrade: Enable minecart upgrade
+	Hide: "Hide "
+	Show: "Show "
+	PermanentUpgrades: Permanent upgrades
+	LifeBonus: Max life +
+	ManaBonus: Max mana +
+	FasterLifeRegeneration: Faster life regeneration
+	Defense4: Defense +4
+	FasterManaRegeneration: Faster mana regeneration
+	Luck003: Luck +0.03
+	FishingPower3: Fishing power +3
+	MiningTime5: Mining time -5%
+	ExtendedCraftingRange: Extended crafting range
+	ExtraAccessory: +1 accessory slot in Expert or Master Mode
+	BiomeTorchesUnlocked: Biome torches unlocked
+	MinecartUpgradeUnlocked: Minecart upgrade unlocked
+	PreviousPageCharacterStats: Previous page – character stats
+	NextPageCombatStats: Next page – combat stats
+	MaxLife: Max life
+	MaxMana: Max mana
+	Defense: Defense
+	DamageReduction: Damage reduction
+	MovementSpeed: Movement speed
+	MinionSlots: Minion slots
+	Luck: Luck
+	MeleeSpeed: Melee speed
+	NoChangesToCombatStats: No changes to combat stats
+	NoChangesToCharacterStats: No changes to character stats
+	Speed: Speed
+	Housing: Housing
+	CheckHousing: Check housing
+	BuilderToggles: Builder toggles
+	ModDisplays: Mod displays
+	VanillaDisplays: Vanilla displays
+	NoDisplaysAvailable: No displays available
+	Hidden: " (hidden)"
+	Visible: " (visible)"
+	HoldShiftForDetails: Hold Shift for details
+	Inventory: Inventory
+	CharacterStats: Character stats
+	Information: Information
+	HousingRightClickToSendTownNpcsHome: Housing · Right-click to send town NPCs home
+	ChangeSkin: Change skin
+	Accessories: Accessories
+	Helmet: Helmet
+	Chestplate: Chestplate
+	Leggings: Leggings
+	UnlockHotbar: Unlock hotbar
+	LockHotbar: Lock hotbar
+	GameSettings: Game settings
+	SortInventory: Sort inventory
+	QuickStackToNearbyChests: Quick stack to nearby chests
+	Crafting: Crafting
+	ScrollForIngredients: " (scroll for ingredients)"
+	ShiftLeftClickToCraftAllIntoInventory: " · Shift + left-click to craft all into inventory"
+	DisableWhitedragonwardrobeBeforeEnablingMineventory: Disable WhiteDragonWardrobe before enabling Mineventory.
+	SettingsOrSkinMigrationIncomplete: "Settings or skin migration incomplete. "
+	PngRequired: A 64×64 PNG is required
+	SelectA6464PngSkin: Select a 64×64 PNG skin
+	TheSkinIsFullyTransparent: The skin is fully transparent
+	CheckThePngAndFolderPermissions: Check the PNG and folder permissions
+	AddPngFilesToTheFolderAndRefresh: Add PNG files to the folder and refresh
+	SelectAFileToApplyIt: Select a file to apply it
+	LocalSkins: Local skins
+	Folder: Folder
+	Refresh: Refresh
+	SkinApplied: Skin applied
+	Reset: Reset
+	DefaultSkinRestored: Default skin restored
+	Back: Back
+	MeleeCrit: Melee critical chance
+	RangedCrit: Ranged critical chance
+	MagicCrit: Magic critical chance
+	MeleeDamage: Melee damage (base 100)
+	RangedDamage: Ranged damage (base 100)
+	MagicDamage: Magic damage (base 100)
+	SummonDamage: Summon damage (base 100)
+	ModdedBaseLife: Modded base life
+	ModdedBaseMana: Modded base mana
+	BuffEffects: Buff effects
+	EquipmentEffects: Equipment effects
+	InventoryEffects: Inventory effects
+	EquipmentSynergy: Equipment synergy
+	Permanent: " · permanent"
+	SetBonus: Set bonus
+	SetSuffix: " · set bonus"
+	OgreSpit: Ogre spit
+	Dazed: Dazed
+	Slow: Slow
+	Chilled: Chilled
+	RaisedShield: Raised shield
+	BaseValue: "Base value: "
+	TorchLuck: Torch luck
+	LuckPotion: Luck potion
+	Ladybug: Ladybug
+	CoinLuck: Coin luck
+	LanternNight: Lantern Night
+	GardenGnome: Garden Gnome
+	LuckyCoin: Lucky Coin
+	LuckyHorseshoe: Lucky Horseshoe
+	OtherEquipment: Other equipment
+	UnknownSource: Unknown source
+	AdditiveBonuses: Additive bonuses
+	PercentageBonuses: Percentage bonuses
+	DefensePenalty: Defense penalty
+	IndependentMultipliers: Independent multipliers
+	FlatBonus: Flat bonus
+	RoundAndClampToZeroOrAbove: Round and clamp to zero or above(
+	Chest: Chest
+	Rename: Rename
+	DisableAutoPickup: Disable auto-pickup
+	EnableAutoPickup: Enable auto-pickup
+	LootAll: Loot all
+	SortContainer: Sort container
+	DepositAll: Deposit all
+	QuickStack: Quick stack
+	Restock: Restock
+	HideCoinsAndAmmo: Hide coins and ammo
+	CoinsAndAmmo: Coins and ammo
+	Coins: Coins
+	Ammo: Ammo
+	NoTeam: No team
+	RedTeam: Red team
+	GreenTeam: Green team
+	BlueTeam: Blue team
+	YellowTeam: Yellow team
+	PinkTeam: Pink team
+	TeamPvp01: Team & PvP · {0} · {1}
+	Team: Team
+	PvpEnabled: PvP on
+	PvpDisabled: PvP off
+	DisablePvp: Disable PvP
+	EnablePvp: Enable PvP
+	Cooldown0S: Cooldown {0}s
+	DragTheBorderToMoveTheTrashSlot: Drag the border to move the trash slot
+}

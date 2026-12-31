@@ -1,0 +1,5 @@
+displayName = 我的背包（Mineventory）
+author = baixiaoxiao & Codex
+version = 0.5.8
+side = Client
+sortAfter = BossChecklist, ImproveGame, MagicStorage, CalamityMod, FargowiltasSouls

@@ -1,0 +1,40 @@
+Mineventory 0.5.3 · Third-party artwork / 第三方图标
+These terms apply to the listed artwork and its adaptations. No endorsement is implied.
+以下条款分别适用于所列图标及改编版。原图和处理脚本随包提供，见文末。
+
+Settings.png — Applied Energistics 2 19.2.17
+Textures (c) 2020 Ridanisaurus Rid and (c) 2013–2020 AlgorithmX2 et al.
+https://github.com/AppliedEnergistics/Applied-Energistics-2/tree/1.21.1#license
+assets/ae2/textures/guis/states.png
+2026-11-23 · Matching reference: 18×20 frame at (176,128) and 16×16 symbol
+from (32,64) at (1,2). Project-supplied Settings.png is included as a standalone file.
+The full states.png atlas is not distributed. AE2 artwork license:
+Creative Commons Attribution-NonCommercial-ShareAlike 3.0 Unported.
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode
+设置图标由项目方提供，仅随附单张图标。以上为相同图案的上游来源及许可信息。
+
+FavoriteLock.png — Inventory Profiles Next 2.2.5
+Author per JAR metadata: Mirinimi. Copyright remains with the original contributors.
+https://inventory-profiles-next.github.io/
+https://github.com/Inventory-Profiles-Next/Inventory-Profiles-Next
+assets/inventoryprofilesnext/textures/gui/overlay.png
+2026-11-23 · Cropped a 6×7 lock at (91,46). Original and crop under GNU Affero
+General Public License version 3 (JAR declaration AGPL-3). See AGPL-3.0.txt.
+收藏锁从原图裁切，遵循 GNU AGPL 第三版。原图和生成方法见随附压缩包。
+
+Gold.png, Silver.png, EquipmentSwitch.png — Curios 5.14.1+1.20.1
+Copyright (C) 2018-2020 C4. GNU LGPL 3.0 or later.
+https://github.com/TheIllusiveC4/Curios/tree/1.20.x/src/main/resources/assets/curios/textures/gui
+2026-11-26 · Cropped 14×14 from inventory.png at (50,14) and (50,0).
+2026-11-23 · Cropped 40×17 from inventory_revamp.png at (123,0).
+See LICENSE, GPL, GPL.LESSER and Curios-credit.txt. Dates follow local asset records.
+金银槽和装备切换图标由原图裁切，适用 LGPL 第三版或更新版本。上列日期据本地素材记录。
+
+Source / 获取源材料
+Extract Mineventory.tmod using tModLoader's mod extraction tool. Unpack
+licenses/Artwork-source.zip. The original PNG files are included without conversion.
+Run python rebuild.py with Python 3 and Pillow to create all five icons in out/.
+使用 tModLoader 解包功能提取模组，再解压 licenses/Artwork-source.zip。
+其中含可编辑 PNG 和脚本。安装 Pillow 后运行 python rebuild.py 即可在 out 目录生成五张图标。
+No warranty is provided, including for merchantability or fitness for a particular purpose.

@@ -1,0 +1,204 @@
+Keybinds.SwitchInventory.DisplayName: 切换原版背包
+
+Configs: {
+	HotbarLayout: {
+		Bottom: {
+			Label: 新版（底部居中）
+			// Tooltip: ""
+		}
+
+		UpperLeft: {
+			Label: 新版（左上角）
+			// Tooltip: ""
+		}
+
+		Vanilla: {
+			Label: 原版（左上角）
+			// Tooltip: ""
+		}
+
+		// Tooltip: ""
+	}
+
+	InventoryConfig: {
+		DisplayName: 我的背包显示设置
+
+		VanillaResourceBars: {
+			Label: 使用原版生命和魔力栏
+			Tooltip: 将生命和魔力移回右上角，沿用游戏中选择的资源栏样式。
+		}
+
+		Hotbar: {
+			Label: 快捷栏样式与位置
+			Tooltip: 底部快捷栏对应顶部居中的 Boss 血条。两种左上角快捷栏均保留 Boss 血条的原版位置。
+		}
+
+		AlwaysShowDifficultyButtons: {
+			Label: 常驻显示难度选择按钮
+			Tooltip: 打开背包时始终显示灾厄和 Fargo 灵魂的难度按钮。关闭时，各按钮在选定难度后再显示两次。
+		}
+
+		HideImproveTrash: {
+			Label: 隐藏「更好的体验」垃圾栏
+			Tooltip: 隐藏六格回收栏和齿轮，保留自动垃圾桶功能。
+		}
+	}
+}
+
+UI: {
+	BrowseRecipes: 查看可制作配方
+	NoRecipes: 暂无可制作配方
+	RecipeRequirements: 请检查材料、制作站和配方条件
+	BossLog: Boss 日志
+	BackToVanity: 返回装饰
+	BackToEquipment: 返回穿戴
+	ShowDyes: 切换到染料
+	Dye: 染料
+	NoEquipmentSlotsAvailable: 没有可用的穿戴槽
+	ShowEquipment: 切换到穿戴
+	ShowVanity: 切换到装饰
+	Accessory: "饰品 "
+	VanitySlot: 装饰槽
+	EquipmentSlot: 穿戴槽
+	Pet: 宠物
+	LightPet: 照明宠物
+	Minecart: 矿车
+	Mount: 坐骑
+	Hook: 钩爪
+	DisableMinecartUpgrade: 关闭矿车升级效果
+	EnableMinecartUpgrade: 开启矿车升级效果
+	Hide: 隐藏
+	Show: 召出
+	PermanentUpgrades: 永久增益
+	LifeBonus: 最大生命值 +
+	ManaBonus: 最大魔力值 +
+	FasterLifeRegeneration: 加快生命再生
+	Defense4: 防御 +4
+	FasterManaRegeneration: 提高魔力再生
+	Luck003: 幸运值 +0.03
+	FishingPower3: 渔力 +3
+	MiningTime5: 挖掘用时倍率 -5%
+	ExtendedCraftingRange: 扩大制作站范围
+	ExtraAccessory: 专家或大师模式饰品栏 +1
+	BiomeTorchesUnlocked: 解锁生物群系火把
+	MinecartUpgradeUnlocked: 解锁矿车升级
+	PreviousPageCharacterStats: 上一页：角色属性
+	NextPageCombatStats: 下一页：战斗属性
+	MaxLife: 最大生命值
+	MaxMana: 最大魔力值
+	Defense: 防御
+	DamageReduction: 伤害减免
+	MovementSpeed: 移动速度倍率
+	MinionSlots: 召唤栏位
+	Luck: 幸运值
+	MeleeSpeed: 近战攻速倍率
+	NoChangesToCombatStats: 战斗属性无变化
+	NoChangesToCharacterStats: 角色属性无变化
+	Speed: 速度
+	Housing: 住房
+	CheckHousing: 查询房屋
+	BuilderToggles: 建造开关
+	ModDisplays: 模组信息
+	VanillaDisplays: 原版信息
+	NoDisplaysAvailable: 暂无可用显示
+	Hidden: （已隐藏）
+	Visible: （已显示）
+	HoldShiftForDetails: 按 Shift 显示细节
+	Inventory: 背包
+	CharacterStats: 角色数值
+	Information: 信息
+	HousingRightClickToSendTownNpcsHome: 住房 · 右键让城镇 NPC 回家
+	ChangeSkin: 更换皮肤
+	Accessories: 饰品装配
+	Helmet: 头盔
+	Chestplate: 胸甲
+	Leggings: 护腿
+	UnlockHotbar: 解锁快捷栏
+	LockHotbar: 锁定快捷栏
+	GameSettings: 游戏设置
+	SortInventory: 整理背包
+	QuickStackToNearbyChests: 快速堆叠到附近箱子
+	Crafting: 合成
+	ScrollForIngredients: （滚轮查看材料）
+	ShiftLeftClickToCraftAllIntoInventory: " · Shift + 左键全部制作到背包"
+	DisableWhitedragonwardrobeBeforeEnablingMineventory: 请先停用旧版方块背包（WhiteDragonWardrobe），再启用我的背包（Mineventory）。
+	SettingsOrSkinMigrationIncomplete: 旧版配置或皮肤迁移未完成：
+	PngRequired: 需要 64×64 PNG 文件
+	SelectA6464PngSkin: 请选择 64×64 PNG 皮肤
+	TheSkinIsFullyTransparent: 皮肤完全透明
+	CheckThePngAndFolderPermissions: 操作失败，请检查 PNG 文件和目录权限
+	AddPngFilesToTheFolderAndRefresh: 将 PNG 放进目录，然后点刷新
+	SelectAFileToApplyIt: 点击文件名即可应用
+	LocalSkins: 本地皮肤
+	Folder: 打开目录
+	Refresh: 刷新
+	SkinApplied: 已应用本地皮肤
+	Reset: 恢复默认
+	DefaultSkinRestored: 已恢复浅蓝发女孩
+	Back: 返回背包
+	MeleeCrit: 近战暴击率
+	RangedCrit: 远程暴击率
+	MagicCrit: 魔法暴击率
+	MeleeDamage: 近战伤害（基准 100）
+	RangedDamage: 远程伤害（基准 100）
+	MagicDamage: 魔法伤害（基准 100）
+	SummonDamage: 召唤伤害（基准 100）
+	ModdedBaseLife: 模组基础生命调整
+	ModdedBaseMana: 模组基础魔力调整
+	BuffEffects: 状态结算
+	EquipmentEffects: 装备结算
+	InventoryEffects: 物品栏效果
+	EquipmentSynergy: 装备联动
+	Permanent: " · 永久"
+	SetBonus: 套装结算
+	SetSuffix: " · 套装"
+	OgreSpit: 食人魔黏液
+	Dazed: 眩晕
+	Slow: 缓慢
+	Chilled: 寒冷
+	RaisedShield: 举盾
+	BaseValue: "实体基础数值: "
+	TorchLuck: 环境火把
+	LuckPotion: 幸运药水
+	Ladybug: 瓢虫
+	CoinLuck: 微光投币
+	LanternNight: 灯笼夜
+	GardenGnome: 花园侏儒
+	LuckyCoin: 幸运硬币
+	LuckyHorseshoe: 幸运马掌
+	OtherEquipment: 其他装备
+	UnknownSource: 未识别来源
+	AdditiveBonuses: 加法乘区
+	PercentageBonuses: 乘法乘区
+	DefensePenalty: 防御减值
+	IndependentMultipliers: 独立乘法乘区
+	FlatBonus: 最终加成
+	RoundAndClampToZeroOrAbove: 取整并限为非负(
+	Chest: 宝箱
+	Rename: 重命名
+	DisableAutoPickup: 关闭自动吸入
+	EnableAutoPickup: 开启自动吸入
+	LootAll: 全部取出
+	SortContainer: 整理容器
+	DepositAll: 全部存入
+	QuickStack: 快速堆叠
+	Restock: 补货
+	HideCoinsAndAmmo: 收起钱币和弹药
+	CoinsAndAmmo: 钱币和弹药
+	Coins: 钱币
+	Ammo: 弹药
+	NoTeam: 无队
+	RedTeam: 红队
+	GreenTeam: 绿队
+	BlueTeam: 蓝队
+	YellowTeam: 黄队
+	PinkTeam: 粉队
+	TeamPvp01: 队伍与 PvP · {0} · {1}
+	Team: 队伍
+	PvpEnabled: PvP 开
+	PvpDisabled: PvP 关
+	DisablePvp: 关闭 PvP
+	EnablePvp: 开启 PvP
+	Cooldown0S: 冷却 {0} 秒
+	DragTheBorderToMoveTheTrashSlot: 拖动外框移动垃圾桶
+}
